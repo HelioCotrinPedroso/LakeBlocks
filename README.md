@@ -1,5 +1,7 @@
 # LakeBlocks
 
+**[Play LakeBlocks](https://heliocotrinpedroso.github.io/LakeBlocks/)**
+
 **Practice data engineering by playing.** A free browser game about building, fixing and studying data platforms on Databricks.
 
 ![LakeBlocks: an architecture board with a production ticket](preview.png)

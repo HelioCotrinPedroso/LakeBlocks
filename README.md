@@ -1,0 +1,39 @@
+# LakeBlocks
+
+**Practice data engineering by playing.** A free browser game about building, fixing and studying data platforms on Databricks.
+
+![LakeBlocks: an architecture board with a production ticket](preview.png)
+
+## What you can do
+
+- **Fix production tickets.** A business area complains, you read the evidence, change the architecture and deploy the fix. Skew, spill, small files, late data, exposed personal data and more.
+- **Build 7 architectures.** Medallion, real time, machine learning, RAG, MCP, agents and data mesh. Every block writes its own PySpark, SQL or YAML.
+- **Learn Asset Bundles.** 13 lessons with a YAML editor and a simulated CLI.
+- **Study for the exam.** Lessons, code exercises and 164 questions covering the 33 objectives of the Data Engineer Associate exam guide.
+- **Share what you solved.** Each solution becomes a report with an image and a ready post.
+
+Available in English and Portuguese, in light and dark themes.
+
+## How it works
+
+LakeBlocks is a single HTML file with no build step and no server. Your progress stays in your browser.
+
+To run it locally, download `index.html` and open it.
+
+## What it is not
+
+The platform is simulated: no code runs on Databricks, and the metrics are illustrative. The questions are original study material, not questions from the official exam. Check the [Databricks documentation](https://docs.databricks.com) before using any generated code.
+
+## Feedback
+
+Found a mistake, or have a production problem that should become a ticket? Open an issue.
+
+## Author
+
+Created by **Hélio Pedroso**, Data Engineer. [LinkedIn](https://www.linkedin.com/in/helio-cotrin/)
+
+If LakeBlocks helped you, share it and mention me. That is how it reaches more people.
+
+---
+
+Independent study project, not affiliated with or endorsed by Databricks. Third-party licenses are in [THIRD_PARTY.md](THIRD_PARTY.md).

@@ -12,6 +12,7 @@
 - **Build 7 architectures.** Medallion, real time, machine learning, RAG, MCP, agents and data mesh. Every block writes its own PySpark, SQL or YAML.
 - **Know each component.** Every block explains what it does, when to use it, when to avoid it and what each setting changes, with links to the official documentation. A glossary covers the terms along the way.
 - **Weigh the cost.** Set the data volume, the peaks and the DBU prices, and see what each choice does to the monthly bill, the load time and the data age. Compare two options and copy the defense.
+- **Organize files.** 9 lessons on where each file lives, when to use year and month folders, late and corrected files, and reprocessing a single day, with a simulated file system and pipeline.
 - **Learn Asset Bundles.** 13 lessons with a YAML editor and a simulated CLI.
 - **Study for the exam.** Lessons, code exercises and 164 questions covering the 33 objectives of the Data Engineer Associate exam guide.
 - **Share what you solved.** Each solution becomes a report with an image and a ready post.

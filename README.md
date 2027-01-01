@@ -13,7 +13,7 @@
 - **Know each component.** Every block explains what it does, when to use it, when to avoid it and what each setting changes, with links to the official documentation. A glossary covers the terms along the way.
 - **Weigh the cost.** Set the data volume, the peaks and the DBU prices, and see what each choice does to the monthly bill, the load time and the data age. Compare two options and copy the defense.
 - **Organize files.** 9 lessons on where each file lives, when to use year and month folders, late and corrected files, and reprocessing a single day, with a simulated file system and pipeline.
-- **Practice Git.** 8 lessons with a simulated Git and GitHub, and a commit graph that changes at every command: branches, pull requests, conflicts, revert and hotfixes.
+- **Practice Git.** 8 lessons with a simulated Git and GitHub, and a commit graph that changes at every command: branches, pull requests, conflicts, revert and hotfixes. Visual Git animates 19 operations and 6 stories, such as merge versus rebase.
 - **Learn bundles.** 13 lessons on Declarative Automation Bundles (formerly Databricks Asset Bundles), with a YAML editor and a simulated CLI.
 - **Make it stick.** Daily practice of ten questions with spaced repetition and a map of the components you know.
 - **Study for the exam.** Lessons, code exercises and 164 questions covering the 33 objectives of the Data Engineer Associate exam guide.
@@ -23,7 +23,7 @@ Available in English and Portuguese, in light and dark themes.
 
 ## How it works
 
-LakeBlocks is a single HTML file with no build step and no server. Your progress stays in your browser.
+LakeBlocks is a single HTML file with no build step and no server. Your progress stays in your browser, and you can download a copy and restore it elsewhere.
 
 To run it locally, download `index.html` and open it.
 

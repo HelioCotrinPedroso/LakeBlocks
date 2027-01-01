@@ -11,6 +11,7 @@
 - **Fix production tickets.** A business area complains, you read the evidence, change the architecture and deploy the fix. Skew, spill, small files, late data, exposed personal data and more.
 - **Build 7 architectures.** Medallion, real time, machine learning, RAG, MCP, agents and data mesh. Every block writes its own PySpark, SQL or YAML.
 - **Know each component.** Every block explains what it does, when to use it, when to avoid it and what each setting changes, with links to the official documentation. A glossary covers the terms along the way.
+- **Weigh the cost.** Set the data volume, the peaks and the DBU prices, and see what each choice does to the monthly bill, the load time and the data age. Compare two options and copy the defense.
 - **Learn Asset Bundles.** 13 lessons with a YAML editor and a simulated CLI.
 - **Study for the exam.** Lessons, code exercises and 164 questions covering the 33 objectives of the Data Engineer Associate exam guide.
 - **Share what you solved.** Each solution becomes a report with an image and a ready post.
@@ -25,7 +26,7 @@ To run it locally, download `index.html` and open it.
 
 ## What it is not
 
-The platform is simulated: no code runs on Databricks, and the metrics are illustrative. The questions are original study material, not questions from the official exam. Check the [Databricks documentation](https://docs.databricks.com) before using any generated code.
+The platform is simulated: no code runs on Databricks, and the metrics are illustrative. The cost simulator is a model for comparing options, not a quote. The questions are original study material, not questions from the official exam. Check the [Databricks documentation](https://docs.databricks.com) before using any generated code.
 
 ## Feedback
 
